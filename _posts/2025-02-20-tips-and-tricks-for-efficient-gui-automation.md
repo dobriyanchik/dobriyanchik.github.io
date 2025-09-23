@@ -10,8 +10,9 @@ series:     "GUI test automation"
 * content
 {:toc}
 
-GUI automated tests are the most slow, unstable and harmful among all automated tests types. Thus they require more careful handling and more efforts to not to make them a pain in your ... test automation  
 ![](https://imgs.xkcd.com/comics/automation.png)
+
+GUI automated tests are the most slow, unstable and harmful among all automated tests types. Thus they require more careful handling and more efforts to not to make them a pain in your ... test automation  
 
 * * *
 
