@@ -14,7 +14,7 @@ code{
     border-radius: 3px;
     font-family: "Iosevka Mono",monospace,sans-serif;
     font-size-adjust: 0.55;
-    font-weight: 300;
+    /*font-weight: 300;*/
 }
 
 pre {
@@ -34,7 +34,6 @@ pre {
 }
 
 .code-header {
-  
     border-radius: 3px;
     padding: 0 10px 0 10px;
     font-family: "Iosevka Mono",monospace,sans-serif;
@@ -45,10 +44,8 @@ pre {
     align-items: center;
     font-size-adjust: 0.55;
     font-weight: 300;
-  
     /* the label block */
     span {
-  
       /* label text */
       &::after {
         content: attr(data-label-text);
@@ -88,7 +85,6 @@ pre {
 
     .highlight {
         border-radius: 3px;
-    
         background: #f1f2f7;
         .hll { background-color: #f1f2f7; }
         .c { color: #888b94 } /* Comment */
@@ -165,7 +161,6 @@ pre {
             color: #a7a7a7;
         }
     }
-    
     code {
         color: #a7a7a7;
         background-color: rgba(255, 255, 255, 0.06);
@@ -179,7 +174,6 @@ pre {
 
     .highlight {
         border-radius: 3px;
-    
         background: #24283b;
         .hll { background-color: #24283b; }
         .c { color: #5f6996 } /* Comment */
