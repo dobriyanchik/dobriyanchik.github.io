@@ -10,6 +10,10 @@ in-header: true
 * content
 {:toc}
 
+## Music
+
+ - [My lovely wife's Telegram channel about music and handpan](https://t.me/HandpanUniverse)
+
 ## .NET
 
  - [Meziantou's blog](https://www.meziantou.net)
@@ -18,12 +22,10 @@ in-header: true
 
  - [ASCIIFlow](https://asciiflow.com/#/)
 
-## Cool Jekyll themes
+## Misc
 
- - [Chalk](https://jamstackthemes.dev/theme/jekyll-chalk/)
- - [Thinkspace](https://jamstackthemes.dev/theme/jekyll-thinkspace/)
- - [jekyllBear](https://jamstackthemes.dev/theme/jekyllbear/)
- - [Hacker Blog](https://jamstackthemes.dev/theme/jekyll-theme-hacker-blog/)
+ - [ummshsh's blog about music and other things](https://ummshsh.github.io)
+
 
 ## Comments
 
